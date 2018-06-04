@@ -4,9 +4,10 @@ This wiki contains a collection of information and links that will assist you in
 
 Individual topics can be accessed using the list to the left.
 
+***
+
 **Schedule**
 
-Morning
 8:00 - 8:15: Course Intro and Installation
 8:15 - 8:30: Introduction to R and RStudio
 8:30 - 9:30: ggplot2
@@ -16,10 +17,10 @@ Morning
 
 12:00 - 1:00: Lunch Break
 
-**Afternoon**
 1:00 - 3:00: Working through the Case Study in R
 3:00 - 4:00: Wrap-up and Additional Examples and Discussion
 
+***
 
 **Useful links:**
 
