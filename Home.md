@@ -6,5 +6,5 @@ Individual topics can be accessed using the list to the left.
 
 Useful links:
 
-Phyloseq GitHub page: https://joey711.github.io/phyloseq/
-dada2 GitHub page: https://benjjneb.github.io/dada2/
+- Phyloseq GitHub page: https://joey711.github.io/phyloseq/
+- dada2 GitHub page: https://benjjneb.github.io/dada2/
