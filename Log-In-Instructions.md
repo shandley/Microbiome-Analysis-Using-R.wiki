@@ -26,7 +26,7 @@ By selecting it in the file browser in the lower right
 
 ***
 
-# RStudio Desktop
+# RStudio Desktop (backup solution #1)
 
 ### Open RStudio and start a new Rstudio project from the github repo
     
@@ -45,7 +45,7 @@ Open and run the following R script (or execute it from the command line):
 
 ***
 
-## Docker
+## Docker (backup solution #2)
 
 Alternatively, you can [install docker](https://docs.docker.com/install/),
 and then run our everything-installed-already docker container
