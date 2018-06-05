@@ -1,3 +1,5 @@
+Our goal is to use Studio Cloud for the duration of the course. As students you will only need to follow the section called RStudio cloud below. The RStudio Desktop and Docker sections are only there as back-up solutions.
+
 # RStudio Cloud
 
 ### Log in to RStudio Cloud @ https://rstudio.cloud
