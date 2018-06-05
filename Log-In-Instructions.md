@@ -22,6 +22,8 @@ Add a permanent copy to your own Projects by clicking "Save a Permanent Copy", a
 
 By selecting it in the file browser in the lower right
 
+***
+
 # RStudio Desktop
 
 ### Open RStudio and start a new Rstudio project from the github repo
@@ -38,6 +40,8 @@ or by calling an R script that already defines the installation commands.
 Open and run the following R script (or execute it from the command line):
 
 `install.R`
+
+***
 
 ## Docker
 
